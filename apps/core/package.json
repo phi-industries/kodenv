@@ -1,16 +1,16 @@
 {
-  "name": "codenv",
+  "name": "kodenv",
   "version": "0.0.1",
   "description": "Bring type-safe to your environment variables.",
-  "homepage": "https://github.com/phi-industries/codenv",
+  "homepage": "https://github.com/phi-industries/kodenv",
   "bugs": {
-    "url": "https://github.com/phi-industries/codenv/issues"
+    "url": "https://github.com/phi-industries/kodenv/issues"
   },
   "license": "MIT",
   "author": "Toby Nguyen <hi@tobyngn.me>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/phi-industries/codenv.git"
+    "url": "git+https://github.com/phi-industries/kodenv.git"
   },
   "files": [
     "dist"
