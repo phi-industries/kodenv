@@ -1,0 +1,6 @@
+{
+  "extends": "@tobyngn/tsconfig/bundler/no-dom",
+  "compilerOptions": {
+    "types": ["node"]
+  }
+}

@@ -1,0 +1,31 @@
+packages:
+  - apps/*
+  - packages/*
+
+catalogMode: prefer
+
+catalog:
+  '@standard-schema/spec': ^1.1.0
+  '@standard-schema/utils': ^0.3.0
+  '@tobyngn/tsconfig': ^1.0.1
+  '@types/node': ^26.6.5
+  consola: ^3.4.2
+  tsrs: ^7.1.0-rc.5
+  typescript: ^7.0.2
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
+  vite-plus: 1.11.0
+
+overrides:
+  vite@*: 'catalog:'
+
+minimumReleaseAgeExclude:
+  - '@voidzero-dev/vite-plus-core@8.4.4000'
+  - '@voidzero-dev/vite-plus-darwin-arm64@1.11.0'
+  - '@voidzero-dev/vite-plus-darwin-x64@1.11.0'
+  - '@voidzero-dev/vite-plus-linux-arm64-gnu@1.11.0'
+  - '@voidzero-dev/vite-plus-linux-arm64-musl@1.11.0'
+  - '@voidzero-dev/vite-plus-linux-x64-gnu@1.11.0'
+  - '@voidzero-dev/vite-plus-linux-x64-musl@1.11.0'
+  - '@voidzero-dev/vite-plus-win32-arm64-msvc@1.11.0'
+  - '@voidzero-dev/vite-plus-win32-x64-msvc@1.11.0'
+  - vite-plus@1.11.0
