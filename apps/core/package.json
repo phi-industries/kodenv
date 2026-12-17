@@ -1,5 +1,5 @@
 {
-  "name": "@codenv/core",
+  "name": "codenv",
   "version": "0.0.1",
   "description": "Bring type-safe to your environment variables.",
   "homepage": "https://github.com/phi-industries/codenv",
