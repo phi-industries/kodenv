@@ -1,5 +1,5 @@
 {
-  "name": "@codenv/monorepo",
+  "name": "@kodenv/monorepo",
   "version": "0.0.0",
   "private": true,
   "type": "module",
