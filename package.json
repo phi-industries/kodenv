@@ -10,6 +10,8 @@
   "devDependencies": {
     "@tobyngn/tsconfig": "catalog:",
     "@types/node": "catalog:",
+    "taze": "catalog:",
+    "tegami": "catalog:",
     "tsrs": "catalog:",
     "vite-plus": "catalog:"
   },
