@@ -6,36 +6,30 @@ on:
     types: [completed]
     branches: [main]
 
+permissions:
+  contents: write
+  id-token: write
+  pull-requests: write
+
 env:
   NODE_VERSION: 'lts/*'
 
 jobs:
   publish:
-    name: Publish
-    if: >
-      github.event.workflow_run.event == 'push' &&
+    if: >-
       github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_branch == 'main' &&
       github.event.workflow_run.head_repository.full_name == github.repository
     runs-on: ubuntu-latest
-    timeout-minutes: 20
-
-    concurrency:
-      group: publish
-      queue: max
-      cancel-in-progress: false
-
-    permissions:
-      contents: write
-      id-token: write
-      pull-requests: write
 
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.workflow_run.head_sha }}
           fetch-depth: 0
+          ref: ${{ github.event.workflow_run.head_sha }}
 
-      - uses: voidzero-dev/setup-vp@49c3e4e92c52e7f8392712a9267bbe71c5ab30e5
+      - uses: voidzero-dev/setup-vp@v1.9.0
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: true
