@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [[ -x node_modules/.bin/vp && ! -x "$(git rev-parse --git-path hooks/pre-commit)" ]]; then
+  node_modules/.bin/vp config --no-agent
+fi

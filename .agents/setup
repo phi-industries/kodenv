@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+echo 'Installing workspace dependencies'
+time CI=true pnpm install --frozen-lockfile
+
+mkdir -p "$HOME/.local/bin"
+for tool in vp vpr vpx; do
+  if [[ ! -e "$HOME/.local/bin/$tool" ]]; then
+    ln -sfn "$PWD/node_modules/.bin/$tool" "$HOME/.local/bin/$tool"
+  fi
+done
